@@ -1,6 +1,6 @@
 # Agentic Portfolio — Chase Anderson
 
-Senior DevOps engineer building toward **Agentic AI Engineer** roles. This monorepo is a public body of work: production-shaped systems around async orchestration, tool-using agents, evaluation, and AWS Bedrock — not toy chat wrappers.
+This monorepo is a public body of work: production-shaped systems around async orchestration, tool-using agents, evaluation, and AWS Bedrock — not toy chat wrappers.
 
 ## Positioning
 
